@@ -43,7 +43,7 @@ Every 30 seconds the plugin runs `ccusage blocks --json`, then:
 ### One‑liner
 
 ```bash
-git clone https://github.com/<you>/swiftbar-ai-usage.git
+git clone https://github.com/Trojanku/swiftbar-ai-usage.git
 cd swiftbar-ai-usage
 ./install.sh
 ```

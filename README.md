@@ -68,11 +68,6 @@ open "swiftbar://refreshallplugins"
 - **Logo** — the Claude logomark is embedded as a base64 PNG. Regenerate it at a different
   size with [`scripts/render_claude_logo.py`](scripts/render_claude_logo.py).
 
-## Why no menu flicker?
-
-This plugin deliberately does **not** set `refreshOnOpen`, so opening the dropdown shows the
-last result instantly instead of re‑running the (~1.5s) script and blanking the menu‑bar item.
-
 ## Credits
 
 - Inspired by [NihilDigit/waybar-ai-usage](https://github.com/NihilDigit/waybar-ai-usage).

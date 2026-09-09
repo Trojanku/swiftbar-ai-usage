@@ -9,9 +9,7 @@ current Claude Code **5‑hour session** you've used, right in the menu bar — 
 Claude logomark. It's the macOS counterpart to
 [NihilDigit/waybar-ai-usage](https://github.com/NihilDigit/waybar-ai-usage) (Linux/Waybar).
 
-```
-✳ 8% used · 4h34m
-```
+<img width="1512" height="33" alt="image" src="https://github.com/user-attachments/assets/80807069-b330-4bb9-9c0e-2620fece2753" />
 
 Click it for a breakdown: session window, % used, tokens vs. estimated limit, time left,
 burn rate, cost so far, projected cost, and active models.
